@@ -1,0 +1,4 @@
+# -*- coding: utf-8 -*-
+behave==1.3.3         # BDD scenarios / BDD-сценарии Given / When / Then
+playwright==1.58.0    # Browser automation / Управление браузером
+python-dotenv==1.2.1  # Reading settings from .env / Чтение настроек из .env

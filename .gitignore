@@ -1,0 +1,16 @@
+# Virtual environment / Виртуальное окружение
+.venv/
+
+# Local settings / Локальные настройки
+.env
+
+# Run artifacts / Отчёты запусков
+artifacts/
+
+# Python cache / Временные файлы Python
+__pycache__/
+*.pyc
+
+# PyCharm settings / Настройки PyCharm
+.idea/
+.DS_Store
